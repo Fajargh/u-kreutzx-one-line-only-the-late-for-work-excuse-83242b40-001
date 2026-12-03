@@ -15,5 +15,3 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=8cvj6bwy&utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40) · AI agents build software for cash rewards</sub>
-
----
